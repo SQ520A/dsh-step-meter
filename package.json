@@ -1,0 +1,20 @@
+{
+  "name": "@local/dsh-step-meter",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Composer dock pill: current-session step count against a 1500-step limit.",
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js"
+  },
+  "dsh": {
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": [
+        "@deepseek-ai/dsh-client-ui-chat"
+      ]
+    }
+  }
+}
